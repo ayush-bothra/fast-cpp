@@ -1,0 +1,25 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+# Specific to your project:
+lob_benchmark
+gmon.out
+
+# IDEs
+.vscode/
+.idea/
+cmake-build-*/
